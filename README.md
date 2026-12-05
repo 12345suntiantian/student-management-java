@@ -1,1 +1,9 @@
-# student-management-java
+# 学生管理系统
+使用 Java Swing 实现图形界面，实现学生信息增删改查。
+功能：
+- 添加学生（学号、姓名、年龄、专业）
+- 展示全部学生信息
+- 根据学号查询学生
+- 修改学生信息
+- 删除学生
+  运行方式：直接运行 StudentManagementSystem 类的 main 方法
